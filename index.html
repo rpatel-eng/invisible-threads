@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Invisible Threads | A Mother-Daughter Memoir</title>
+
+  <meta name="description" content="Invisible Threads by Rachana Patel is a memoir about a mother and daughter, love, memory, and the relationships that continue to shape us.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f7f5f0;
+      color: #343b40;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.8;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5e1d9;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      letter-spacing: 3px;
+      color: #34434b;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #505b60;
+      margin-left: 28px;
+      font-size: 13px;
+    }
+
+    .hero {
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 90px 20px;
+      background:
+        linear-gradient(
+          rgba(31, 43, 53, 0.42),
+          rgba(31, 43, 53, 0.55)
+        ),
+        linear-gradient(135deg, #788994, #394b59 55%, #9b9b8c);
+      color: #fffdf8;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      font-size: 11px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(52px, 9vw, 88px);
+      font-weight: 400;
+      letter-spacing: 5px;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(20px, 3vw, 27px);
+      margin-top: 15px;
+    }
+
+    .hero-line {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-style: italic;
+      margin-top: 55px;
+    }
+
+    .divider {
+      width: 65px;
+      height: 1px;
+      background: #d6c5a5;
+      margin: 30px auto;
+    }
+
+    .section {
+      max-width: 900px;
+      margin: auto;
+      padding: 95px 25px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 43px;
+      font-weight: 400;
+      color: #354750;
+      margin-bottom: 25px;
+    }
+
+    .opening {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      color: #536671;
+      margin-bottom: 30px;
+    }
+
+    .description {
+      font-size: 15px;
+      color: #596166;
+      text-align: left;
+    }
+
+    .description p {
+      margin-bottom: 22px;
+    }
+
+    .book-section {
+      background: #eceae3;
+      padding: 85px 20px;
+      text-align: center;
+    }
+
+    .book-section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      font-weight: 400;
+      color: #354750;
+    }
+
+    .book-section p {
+      max-width: 620px;
+      margin: 20px auto;
+      color: #596166;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 32px;
+      border: 1px solid #536671;
+      color: #354750;
+      text-decoration: none;
+      letter-spacing: 1px;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px 20px;
+      color: #777d7e;
+      font-size: 12px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 8px;
+        font-size: 11px;
+      }
+
+      .hero {
+        min-height: 520px;
+      }
+
+      .section {
+        padding: 65px 22px;
+      }
+
+      .section h2 {
+        font-size: 36px;
+      }
+
+      .opening {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">INVISIBLE THREADS</div>
+
+    <nav>
+      <a href="#book">THE BOOK</a>
+      <a href="#story">THE STORY</a>
+      <a href="#author">AUTHOR</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">A memoir by Rachana Patel</div>
+
+        <h1>INVISIBLE THREADS</h1>
+
+        <div class="subtitle">
+          A Mother-Daughter Memoir of Love, Memory, and Continuity
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="hero-line">
+          In pursuit of keeping a memory alive.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="book">
+
+      <h2>The Book</h2>
+
+      <div class="opening">
+        My forty-second birthday began with a phone call…
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="description">
+
+        <p>
+          Invisible Threads is a memoir about a mother and daughter,
+          the life they shared, and the bond that continued to shape
+          them even when oceans stood between them.
+        </p>
+
+        <p>
+          Through memories of everyday moments, music, laughter,
+          family, travel, and the unexpected arrival of a little
+          kitten named Kiwi, Rachana remembers a mother whose life
+          was full of curiosity, independence, and kindness.
+          When her mother is diagnosed with an advanced illness,
+          their relationship enters a different chapter—one filled
+          with difficult decisions, long journeys, late-night
+          conversations, and time together that becomes more
+          precious than ever.
+        </p>
+
+        <p>
+          Years later, through reflection and quiet moments,
+          Rachana comes to recognise that a relationship does not
+          simply end with someone's passing. It remains in the
+          things we carry, the ways we live, and the memories that
+          continue to find us.
+        </p>
+
+        <p>
+          Some relationships stay with us in ways that time and
+          distance cannot change.
+        </p>
+
+      </div>
+    </section>
+
+    <section class="book-section" id="story">
+
+      <h2>A Relationship That Continues</h2>
+
+      <div class="divider"></div>
+
+      <p>
+        Some memories remain close, finding their way into
+        everyday moments and the lives we continue to live.
+      </p>
+
+    </section>
+
+    <section class="section" id="author">
+
+      <h2>About the Author</h2>
+
+      <div class="divider"></div>
+
+      <p>
+        Rachana Patel is the author of Invisible Threads,
+        a memoir about the enduring relationship between
+        a mother and daughter.
+      </p>
+
+    </section>
+
+    <section class="book-section" id="buy">
+
+      <h2>Find the Book</h2>
+
+      <p>
+        Invisible Threads is available in paperback and
+        ebook editions. Explore the available editions
+        and choose your preferred bookseller.
+      </p>
+
+      <a class="button" href="#buy">
+        Retailer links coming soon
+      </a>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Rachana Patel · Invisible Threads
+  </footer>
+
+</body>
+</html>
